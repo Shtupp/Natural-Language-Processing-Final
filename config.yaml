@@ -1,0 +1,23 @@
+data:
+  tokenized_en: data/processed/tokenized.en
+  tokenized_es: data/processed/tokenized.es
+  vocab_en: data/vocab/vocab.en.json
+  vocab_es: data/vocab/vocab.es.json
+  embeddings_en: data/embeddings/embeddings.en.json
+  embeddings_es: data/embeddings/embeddings.es.json
+  word_pairs: data/processed/word_pairs.csv
+
+preprocessing:
+  min_freq: 2
+  negative_ratio: 1
+
+model:
+  embedding_dim: 300
+  hidden_dim: 256
+  output_dir: checkpoints/
+  num_epochs: 10
+  batch_size: 64
+  learning_rate: 0.001
+
+output:
+  alignments_path: data/processed/alignments.txt
